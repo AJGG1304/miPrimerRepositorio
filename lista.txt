@@ -2,3 +2,6 @@
 2. Huevos
 3. Carne
 4. Crema
+5. Pan
+6. Jabón
+7. Mantequilla
